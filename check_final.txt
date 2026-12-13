@@ -1,0 +1,9 @@
+PASS README: 문제 문장 및 빈칸 표시
+PASS 데이터: 정제 데이터 600행
+PASS 코드 문법: 파이썬 파일 4개 문법 검사
+PASS 실행 증거: 로그가 소스보다 최신
+PASS 틀린 사례: results/wrong_examples.csv 존재
+PASS 비밀키: 코드·문서의 비밀키 패턴
+PASS 개인정보: 정제 데이터 열 이름·연락처 형태 검사
+PASS AI 기록: AI_LOG.md 빈칸 표시
+FAIL 0개
